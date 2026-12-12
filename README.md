@@ -1,8 +1,21 @@
-# mannequ.in — Personal Profile Site
+# Mannequ.in — Personal Profile Site
 
 A minimal, dark, single-page personal profile / link-in-bio site inspired by [scael.ing](https://scael.ing/).
 
 Pure static HTML + CSS. No build step required. Deploy anywhere.
+
+
+## New Update!
+- Settings panel (gear button or "S") with live preview, auto-saved to localStorage
+- 10 themes: System, Dark, Light, Mocha, Nord, Dracula, Gruvbox, Solarized,
+  Matrix, High contrast, plus Custom colours
+- Accent override with WCAG contrast readout; accent glow (off/soft/strong)
+- Profile photo upload (square crop, 512px) with initials placeholder fallback
+- Optional Matrix rain background (colour, opacity, speed, size, trail, charset)
+- Font, text size, photo shape, link labels and reduce-motion options
+- YouTube added to main links; optional extra links with per-link toggles
+- Links now defined in one list in js/app.js
+- Saved settings apply from <head> to avoid a flash of the default theme
 
 ## Features
 
