@@ -2,6 +2,8 @@
 
 A minimal, dark, single-page personal profile / link-in-bio site inspired by [scael.ing](https://scael.ing/).
 
+https://minimal-portfolio.ayubbsis.workers.dev/
+
 Pure static HTML + CSS. No build step required. Deploy anywhere.
 
 ## Features
